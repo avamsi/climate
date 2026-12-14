@@ -9,8 +9,8 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	golang.org/x/exp v0.0.0-20250218142911-aa4b98e5adaa
-	golang.org/x/mod v0.43.0
-	golang.org/x/text v0.44.0
+	golang.org/x/mod v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
